@@ -50,8 +50,11 @@ one in Vercel, then revert the commit.
 - **Yarn is committed** in `.yarn/releases/`, since Vercel would otherwise build with Yarn 1.
 - **DNS stays at the registrar,** with only the web records pointing at Vercel. The domain's
   email forwarding lives there too, so moving its nameservers would break email.
-- **Not switched yet (2026-12-23):** the domain still shows the old page, from Firebase, until
-  its web records point at Vercel. Delete this line once they do.
+- **Keep the two `_acme-challenge` NS records at the registrar,** and the domain's DNS zone in
+  Vercel. Through them Vercel can renew the HTTPS certificate; without them it can expire with
+  no warning. First renewal due by 2027-03-09: check that the expiry date has moved.
+- **`www.brandomora.com` is the main address;** `brandomora.com` redirects to it. That's set in
+  Vercel, not here.
 
 ## Rules
 
