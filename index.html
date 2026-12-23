@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <meta
+      name="description"
+      content="Brando Mora, software engineer in NYC. From start-ups to industry giants, I work hard to deliver impact via code for both short term and long term roadmaps."
+    />
+    <meta property="og:title" content="Portfolio" />
+    <meta name="twitter:title" content="Portfolio" />
+    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.jpg" />
+    <!-- In <head>, so it blocks rendering: the first paint already has the page's colours. -->
+    <link rel="stylesheet" href="/src/ui/kit.css" />
+  </head>
+  <body>
+    <!-- `yarn build` puts the rendered page here (scripts/prerender.mjs); in dev it stays
+         empty and src/main.tsx renders into it. -->
+    <div id="root"><!--app-html--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

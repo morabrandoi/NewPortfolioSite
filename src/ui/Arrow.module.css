@@ -1,0 +1,25 @@
+.arrow {
+  display: block;
+  flex: none;
+  width: 20px;
+  height: 30px;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 0.6px;
+  transition: transform 0.2s ease-out;
+}
+
+/* The arrow leans the way it points when the link around it is hovered or focused. */
+a:is(:hover, :focus-visible) > .forward {
+  transform: translateX(8px);
+}
+
+a:is(:hover, :focus-visible) > .outward {
+  transform: translate(8px, -8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arrow {
+    transition: none;
+  }
+}

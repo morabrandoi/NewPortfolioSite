@@ -1,0 +1,14 @@
+/* The site's look: every colour, font and curve. Components read these, never a value of
+   their own. */
+:root {
+  --ui-bg: #000;
+  --ui-surface: #222;
+  --ui-text: #fff;
+  --ui-text-hover: #ffffffbf;
+  --ui-accent: #25b207;
+
+  --ui-font-body: 'Nunito Variable', sans-serif;
+  --ui-font-title: 'Oswald Variable', sans-serif;
+
+  --ui-ease-out: cubic-bezier(0.165, 0.84, 0.44, 1);
+}

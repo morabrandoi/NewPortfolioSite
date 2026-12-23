@@ -1,0 +1,70 @@
+.jobs {
+  display: grid;
+  gap: 32px;
+}
+
+.job {
+  display: grid;
+  gap: 32px;
+}
+
+.logo {
+  justify-self: start;
+  align-self: start;
+}
+
+.company {
+  margin-bottom: 6px;
+  font-size: 22px;
+}
+
+.facts {
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.facts span {
+  display: block;
+}
+
+.highlights {
+  margin: 0 0 16px;
+  padding: 0;
+  font-size: 18px;
+  list-style: none;
+}
+
+.highlights li::before {
+  content: '● ';
+}
+
+.link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 8px 12px 0;
+  font-size: 18px;
+  text-transform: uppercase;
+  transition: color 0.3s var(--ui-ease-out);
+}
+
+.link:hover {
+  color: var(--ui-text-hover);
+}
+
+@media (min-width: 768px) {
+  .jobs,
+  .job {
+    row-gap: 48px;
+  }
+
+  .company {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 992px) {
+  .job {
+    grid-template-columns: 1fr 1.75fr;
+  }
+}

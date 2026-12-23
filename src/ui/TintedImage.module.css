@@ -1,0 +1,13 @@
+.frame {
+  position: relative;
+}
+
+/* A wash of the accent over the picture's own light and dark. */
+.frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--ui-accent);
+  opacity: 0.3;
+  mix-blend-mode: color;
+}

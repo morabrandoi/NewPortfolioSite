@@ -1,0 +1,12 @@
+**/node_modules/
+**/dist/
+dist-server/
+**/.yarn/
+.pnp.cjs
+.pnp.loader.mjs
+# Docs are written by hand to their own line widths.
+*.md
+# Session-local agent files (worktrees, local settings).
+.claude/
+# The editor writes this one.
+.vscode/

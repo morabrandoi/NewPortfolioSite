@@ -1,0 +1,115 @@
+.header {
+  position: relative;
+  z-index: 1;
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.toggle[aria-expanded='true'] {
+  background: var(--ui-surface);
+}
+
+.toggle svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+/* A phone's menu slides down from under the bar, over the page. The nav is the window it
+   slides through; hidden while closed, so its links can't be tabbed to. */
+.nav {
+  position: absolute;
+  inset: 100% 0 auto;
+  overflow: hidden;
+  visibility: hidden;
+  transition: visibility 0s 0.4s;
+}
+
+.nav[data-open='true'] {
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.links {
+  padding: 32px;
+  background: var(--ui-surface);
+  transform: translateY(-100%);
+  transition: transform 0.4s ease;
+}
+
+.nav[data-open='true'] .links {
+  transform: none;
+}
+
+.link {
+  display: block;
+  padding: 24px 0 20px;
+  border-bottom: 4px solid transparent;
+  text-transform: uppercase;
+}
+
+.link:hover {
+  border-bottom-color: var(--ui-accent);
+}
+
+.link:focus-visible {
+  outline-offset: -2px;
+}
+
+@media (min-width: 768px) {
+  .brand {
+    padding-left: 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .toggle {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    overflow: visible;
+    visibility: visible;
+  }
+
+  .links {
+    display: flex;
+    padding: 0;
+    background: none;
+    transform: none;
+    transition: none;
+  }
+
+  .link {
+    padding-inline: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav,
+  .links {
+    transition: none;
+  }
+}
